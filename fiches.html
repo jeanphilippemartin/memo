@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Mémos</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+<link rel="manifest" href="manifest.json">
+</head>
+<body>
+<div class="container">
+    <h1 id="titrePage"></h1>
+
+    <!-- Créer / Modifier un mémo -->
+    <input id="titreFiche" placeholder="Titre de la fiche">
+    <textarea id="contenuFiche" placeholder="Contenu de la fiche"></textarea>
+    <input type="color" id="couleurTexte" value="#000000">
+    <input type="file" id="imageFiche" accept="image/*">
+    <button id="ajouterFiche">Ajouter / Modifier</button>
+
+    <!-- Recherche -->
+    <input id="recherche" placeholder="Rechercher une fiche">
+
+    <!-- Zone lecture mémo -->
+    <div id="lectureContainer" style="display:none;">
+        <textarea id="lectureMemo" readonly></textarea>
+        <img id="lectureImage" style="max-width:100%; border-radius:10px; margin-top:10px;">
+        <button id="retourLecture">Retour à la liste</button>
+    </div>
+
+    <p id="nbFiches"></p>
+    <div id="listeFiches"></div>
+    <button onclick="retourCategorie()">Retour</button>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
